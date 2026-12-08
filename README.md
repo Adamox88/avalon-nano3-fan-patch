@@ -34,9 +34,9 @@ In `heater_nano3_master_image_fanpatch.img`, the `btcminer` binary is patched on
 
 ### Flashing Instructions
 
-1. Keep a backup of the original stock `heater_nano3_master_image.img`.
+1. Download **`AvalonNano3_Recovery_Tool_V1.0`** (includes `KendryteBurningTool-AvalonNano3.exe` and the stock firmware): [MinerFixes download link](https://minerfixes.com/download/view?key=A248E8365409A87F). Keep a backup of the original stock `heater_nano3_master_image.img`.
 2. Connect the Avalon Nano 3 to your PC via USB.
-   * If Windows does not recognize the device, use `zadig-2.8.exe` to install the required USB driver.
+   * If Windows does not recognize the device, use `zadig-2.8.exe` (included in the tool, or download from [zadig.akeo.ie](https://zadig.akeo.ie/)) to install the required USB driver.
 3. Open **`KendryteBurningTool-AvalonNano3.exe`**.
 4. Select **`heater_nano3_master_image_fanpatch.img`** and flash the device.
 5. Reboot and **monitor temperatures in the web interface** during initial testing to ensure your replacement fan provides adequate cooling.
@@ -85,9 +85,9 @@ A `heater_nano3_master_image_fanpatch.img` fájlban mindkét alkalmazáspartíci
 
 ### Telepítés (Flashelés)
 
-1. Készíts biztonsági mentést, vagy őrizd meg az eredeti gyári `heater_nano3_master_image.img` fájlt.
+1. Töltsd le az **`AvalonNano3_Recovery_Tool_V1.0`** csomagot (tartalmazza a `KendryteBurningTool-AvalonNano3.exe` programot és a gyári firmware-t): [MinerFixes letöltési link](https://minerfixes.com/download/view?key=A248E8365409A87F). Őrizd meg az eredeti gyári `heater_nano3_master_image.img` fájlt biztonsági mentésként.
 2. Csatlakoztasd az Avalon Nano 3 készüléket USB-n a számítógéphez.
-   * Ha a Windows nem ismeri fel az eszközt, használd a `zadig-2.8.exe` programot a megfelelő USB driver telepítéséhez.
+   * Ha a Windows nem ismeri fel az eszközt, használd a `zadig-2.8.exe` programot (benne van a csomagban, vagy letölthető innen: [zadig.akeo.ie](https://zadig.akeo.ie/)) a megfelelő USB driver telepítéséhez.
 3. Indítsd el a **`KendryteBurningTool-AvalonNano3.exe`** programot.
 4. Tallózd be a **`heater_nano3_master_image_fanpatch.img`** fájlt, és indítsd el a flashelést.
 5. Indítsd újra a készüléket, és az első használatkor **figyeld a webes felületen a hőmérsékletet**, hogy az új ventilátor megfelelően hűti-e a gépet.
