@@ -41,6 +41,13 @@ In `heater_nano3_master_image_fanpatch.img`, the `btcminer` binary is patched on
 4. Select **`heater_nano3_master_image_fanpatch.img`** and flash the device.
 5. Reboot and **monitor temperatures in the web interface** during initial testing to ensure your replacement fan provides adequate cooling.
 
+### Bug Reports & Feedback
+
+If you experience any issues or unexpected behavior, please open an [Issue](https://github.com/Adamox88/avalon-nano3-fan-patch/issues) and describe the problem in as much detail as possible, including:
+* Replacement fan model, voltage, and wire count (2/3/4-pin)
+* Exact symptoms, error messages, or logs from the web interface
+* Observed chip temperatures and RPM readings
+
 ### Disclaimer
 
 > **Use at your own risk!**
@@ -84,6 +91,13 @@ A `heater_nano3_master_image_fanpatch.img` fájlban mindkét alkalmazáspartíci
 3. Indítsd el a **`KendryteBurningTool-AvalonNano3.exe`** programot.
 4. Tallózd be a **`heater_nano3_master_image_fanpatch.img`** fájlt, és indítsd el a flashelést.
 5. Indítsd újra a készüléket, és az első használatkor **figyeld a webes felületen a hőmérsékletet**, hogy az új ventilátor megfelelően hűti-e a gépet.
+
+### Hibabejelentés és visszajelzés
+
+Ha bármilyen hibát vagy szokatlan működést tapasztalsz, kérlek nyiss egy [Issue-t](https://github.com/Adamox88/avalon-nano3-fan-patch/issues), és írd le a problémát a lehető legrészletesebben:
+* A használt ventilátor típusa, feszültsége és vezetékszáma (2/3/4 pines)
+* A pontos jelenség, hibaüzenet vagy a webes felület naplója (log)
+* A mért chip-hőmérsékletek és fordulatszám-adatok
 
 ### Figyelmeztetés
 
